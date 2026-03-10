@@ -1,0 +1,31 @@
+<html>
+<head>
+<title>color scheme</title>
+</head>
+
+<body>
+<table border-"1" style="width:60%; margin:auto; text-align:center; border-collapse:collapse;">
+
+<tr>
+<th style="background-color:#FF7F32;">orange</th>
+<th style="background-color:#E63946;">red</th>
+<th style="background-color:#FFD166;">yellow</th>
+<th style="background-color:#6A4C93; color:white;">purple</th>
+</tr>
+
+<tr>
+<td>#FF7F32</td>
+<td>#E63946</td>
+<td>#FFD166</td>
+<td>#6A4C93</td>
+</tr>
+
+<tr>
+<td>rgb (255,127,50)</td>
+<td>rgb (230,57,70)</td>
+<td>rgb (255,209,102)</td>
+<td>rgb (106,76,147)</td>
+</tr>
+</table>
+</body>
+</html>
